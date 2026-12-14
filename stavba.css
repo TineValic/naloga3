@@ -1,14 +1,3 @@
 .stavba {
-    border: 2px solid #784212;
-    border-radius: 8px;
-    padding: 16px;
-    background-color: #ffffff;
     color: #784212;
-}
-
-.stavba img {
-    display: block;
-    max-width: 10%;
-    height: auto;
-    margin: 12px 0;
 }
